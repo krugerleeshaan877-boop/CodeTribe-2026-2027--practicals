@@ -1,0 +1,16 @@
+Algorithm steps for the calculator:
+STEP 1- Start
+STEP 2- input the first number
+STEP 3- input the operator (+,-,*;/)
+STEP 5- check the operator
+
+
+Sorting numbers:
+arranging from ascending to descending order.
+12,3,47,8,25,1
+STEP 1- compare the first two numbers
+STEP 2- scan for the smallest number
+STEP 3- ignore the number you already placed
+STEP 4- find the smallest of whats next
+STEP 5- repeat with the rest
+
