@@ -1,0 +1,6 @@
+Interpreter is the thing that reads/runs your code line by line.
+for example: 
+you write code:
+console.log("Hello")
+then the interpreter reads it, and concludes that "oh,this user wants to print "Hello"
+The interpreter runs it immediately and shows Hello in the console.
