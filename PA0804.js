@@ -1,9 +1,14 @@
-let balance = 400;
-let fee = 100;
+//calculate a banking fee for each transaction
 
-function deposit(amount){
-    balance = balance = amount - fee;
-    console.log(`withdrawing: {amount}`);
-    console.log(`new balance: {balance}`);
+var feeAmount = 0.02;
+var latestTrans = 4000;
+var totalFee = feeAmount * latestTrans;
+function calculatefee(){
+    if (latestTrans > 5000){
+        console.log(`the fee for the transaction is : R 10 .00`);
+    }else if (latestTrans >= 5000){
+        console.log(`the fee for the transaction is : R0.00 `)
+    }
 }
-deposit(200);
+
+calculatefee(4000);
