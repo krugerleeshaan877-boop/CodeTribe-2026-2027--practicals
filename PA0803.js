@@ -1,9 +1,9 @@
 let balance = 1200;
 
-function withdraw(amount) {
+function deposit(amount) {
     balance = balance + amount;
-    console.log(`withdrawn {amount}`);
+    console.log(`deposited {amount}`);
     console.log(`new balance: {balance}`);
 }
 
-withdraw(200);
+deposit(200);
